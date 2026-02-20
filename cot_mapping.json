@@ -1,0 +1,210 @@
+{
+    "market_data_tree": {
+        "metals": {
+            "GOLD - COMMODITY EXCHANGE INC.": {
+                "name": "Gold",
+                "correlatory_cot_assets": [
+                    "SILVER - COMMODITY EXCHANGE INC.",
+                    "10Y Treasury Note Yield"
+                ],
+                "yahoo_ticker": "GC=F",
+                "asset_group": "Precious Metals"
+            },
+            "SILVER - COMMODITY EXCHANGE INC.": {
+                "name": "Silver",
+                "correlatory_cot_assets": [
+                    "GOLD - COMMODITY EXCHANGE INC.",
+                    "COPPER - COMMODITY EXCHANGE INC."
+                ],
+                "yahoo_ticker": "SI=F",
+                "asset_group": "Precious Metals"
+            },
+            "COPPER - COMMODITY EXCHANGE INC.": {
+                "name": "Copper",
+                "correlatory_cot_assets": [
+                    "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+                    "AUSTRALIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE"
+                ],
+                "yahoo_ticker": "HG=F",
+                "asset_group": "Base Metals"
+            },
+            "PLATINUM - NEW YORK MERCANTILE EXCHANGE": {
+                "name": "Platinum",
+                "correlatory_cot_assets": [
+                    "GOLD - COMMODITY EXCHANGE INC.",
+                    "PALLADIUM - NEW YORK MERCANTILE EXCHANGE"
+                ],
+                "yahoo_ticker": "PL=F",
+                "asset_group": "Precious Metals"
+            },
+            "PALLADIUM - NEW YORK MERCANTILE EXCHANGE": {
+                "name": "Palladium",
+                "correlatory_cot_assets": [
+                    "PLATINUM - NEW YORK MERCANTILE EXCHANGE",
+                    "GOLD - COMMODITY EXCHANGE INC."
+                ],
+                "yahoo_ticker": "PA=F",
+                "asset_group": "Precious Metals"
+            }
+        },
+        "indices": {
+            "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE": {
+                "name": "S&P 500",
+                "correlatory_cot_assets": [
+                    "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE",
+                    "CBOE Volatility Index"
+                ],
+                "yahoo_ticker": "^GSPC",
+                "asset_group": "Equity Indices"
+            },
+            "DOW JONES INDUSTRIAL AVERAGE - CHICAGO BOARD OF TRADE": {
+                "name": "Dow Jones Industrial Average",
+                "correlatory_cot_assets": [
+                    "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+                    "10Y Treasury Note Yield"
+                ],
+                "yahoo_ticker": "^DJI",
+                "asset_group": "Equity Indices"
+            },
+            "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE": {
+                "name": "NASDAQ Composite",
+                "correlatory_cot_assets": [
+                    "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+                    "Invesco QQQ Trust"
+                ],
+                "yahoo_ticker": "^IXIC",
+                "asset_group": "Equity Indices"
+            },
+            "RUSSELL 2000 STOCK INDEX - ICE FUTURES U.S.": {
+                "name": "Russell 2000",
+                "correlatory_cot_assets": [
+                    "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+                    "iShares Russell 2000 ETF"
+                ],
+                "yahoo_ticker": "^RUT",
+                "asset_group": "Equity Indices"
+            },
+            "FTSE 100 Index": {
+                "name": "FTSE 100",
+                "correlatory_cot_assets": [
+                    "DAX Performance Index",
+                    "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+                ],
+                "yahoo_ticker": "^FTSE",
+                "asset_group": "Equity Indices"
+            },
+            "NIKKEI STOCK AVERAGE - CHICAGO MERCANTILE EXCHANGE": {
+                "name": "Nikkei 225",
+                "correlatory_cot_assets": [
+                    "JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE",
+                    "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+                ],
+                "yahoo_ticker": "^N225",
+                "asset_group": "Equity Indices"
+            },
+            "DAX Performance Index": {
+                "name": "DAX Performance Index",
+                "correlatory_cot_assets": [
+                    "FTSE 100 Index",
+                    "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+                ],
+                "yahoo_ticker": "^GDAXI",
+                "asset_group": "Equity Indices"
+            }
+        },
+        "energy": {
+            "WTI FINANCIAL CRUDE OIL - NEW YORK MERCANTILE EXCHANGE": {
+                "name": "Crude Oil (WTI)",
+                "correlatory_cot_assets": [
+                    "BRENT LAST DAY - NEW YORK MERCANTILE EXCHANGE",
+                    "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE"
+                ],
+                "yahoo_ticker": "CL=F",
+                "asset_group": "Energy"
+            },
+            "BRENT LAST DAY - NEW YORK MERCANTILE EXCHANGE": {
+                "name": "Brent Last Day Financial",
+                "correlatory_cot_assets": [
+                    "WTI FINANCIAL CRUDE OIL - NEW YORK MERCANTILE EXCHANGE",
+                    "RBOB Gasoline"
+                ],
+                "yahoo_ticker": "BZ=F",
+                "asset_group": "Energy"
+            },
+            "E-MINI NATURAL GAS - NEW YORK MERCANTILE EXCHANGE": {
+                "name": "Natural Gas",
+                "correlatory_cot_assets": [
+                    "WTI FINANCIAL CRUDE OIL - NEW YORK MERCANTILE EXCHANGE",
+                    "Heating Oil"
+                ],
+                "yahoo_ticker": "NG=F",
+                "asset_group": "Energy"
+            }
+        },
+        "currencies": {
+            "EURO FX - CHICAGO MERCANTILE EXCHANGE": {
+                "name": "EUR/USD",
+                "correlatory_cot_assets": [
+                    "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE",
+                    "US Dollar Index"
+                ],
+                "yahoo_ticker": "EURUSD=X",
+                "asset_group": "Forex"
+            },
+            "JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE": {
+                "name": "USD/JPY",
+                "correlatory_cot_assets": [
+                    "10Y Treasury Note Yield",
+                    "NIKKEI STOCK AVERAGE - CHICAGO MERCANTILE EXCHANGE"
+                ],
+                "yahoo_ticker": "JPY=X",
+                "asset_group": "Forex"
+            },
+            "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE": {
+                "name": "GBP/USD",
+                "correlatory_cot_assets": [
+                    "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+                    "FTSE 100 Index"
+                ],
+                "yahoo_ticker": "GBPUSD=X",
+                "asset_group": "Forex"
+            },
+            "AUSTRALIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE": {
+                "name": "AUD/USD",
+                "correlatory_cot_assets": [
+                    "COPPER - COMMODITY EXCHANGE INC.",
+                    "GOLD - COMMODITY EXCHANGE INC."
+                ],
+                "yahoo_ticker": "AUDUSD=X",
+                "asset_group": "Forex"
+            },
+            "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE": {
+                "name": "USD/CAD",
+                "correlatory_cot_assets": [
+                    "WTI FINANCIAL CRUDE OIL - NEW YORK MERCANTILE EXCHANGE",
+                    "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+                ],
+                "yahoo_ticker": "USDCAD=X",
+                "asset_group": "Forex"
+            },
+            "SWISS FRANC - CHICAGO MERCANTILE EXCHANGE": {
+                "name": "USD/CHF",
+                "correlatory_cot_assets": [
+                    "GOLD - COMMODITY EXCHANGE INC.",
+                    "EURO FX - CHICAGO MERCANTILE EXCHANGE"
+                ],
+                "yahoo_ticker": "USDCHF=X",
+                "asset_group": "Forex"
+            },
+            "NZ DOLLAR - CHICAGO MERCANTILE EXCHANGE": {
+                "name": "NZD/USD",
+                "correlatory_cot_assets": [
+                    "AUSTRALIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+                    "COPPER - COMMODITY EXCHANGE INC."
+                ],
+                "yahoo_ticker": "NZDUSD=X",
+                "asset_group": "Forex"
+            }
+        }
+    }
+}

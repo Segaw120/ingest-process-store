@@ -1,0 +1,232 @@
+{
+    "market_data_tree": {
+        "metals": {
+            "GC=F": {
+                "name": "Gold",
+                "correlatory_tickers": [
+                    "SI=F",
+                    "^TNX"
+                ],
+                "cftc_cot_name": "GOLD - COMMODITY EXCHANGE INC.",
+                "asset_group": "Precious Metals",
+                "inverted_cot": false
+            },
+            "SI=F": {
+                "name": "Silver",
+                "correlatory_tickers": [
+                    "GC=F",
+                    "HG=F"
+                ],
+                "cftc_cot_name": "SILVER - COMMODITY EXCHANGE INC.",
+                "asset_group": "Precious Metals",
+                "inverted_cot": false
+            },
+            "HG=F": {
+                "name": "Copper",
+                "correlatory_tickers": [
+                    "^GSPC",
+                    "AUDUSD=X"
+                ],
+                "cftc_cot_name": "COPPER - COMMODITY EXCHANGE INC.",
+                "asset_group": "Base Metals",
+                "inverted_cot": false
+            },
+            "PL=F": {
+                "name": "Platinum",
+                "correlatory_tickers": [
+                    "GC=F",
+                    "PA=F"
+                ],
+                "cftc_cot_name": "PLATINUM - NEW YORK MERCANTILE EXCHANGE",
+                "asset_group": "Precious Metals",
+                "inverted_cot": false
+            },
+            "PA=F": {
+                "name": "Palladium",
+                "correlatory_tickers": [
+                    "PL=F",
+                    "GC=F"
+                ],
+                "cftc_cot_name": "PALLADIUM - NEW YORK MERCANTILE EXCHANGE",
+                "asset_group": "Precious Metals",
+                "inverted_cot": false
+            }
+        },
+        "indices": {
+            "^GSPC": {
+                "name": "S&P 500",
+                "correlatory_tickers": [
+                    "^IXIC",
+                    "^VIX"
+                ],
+                "cftc_cot_name": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+                "asset_group": "Equity Indices",
+                "inverted_cot": false
+            },
+            "^DJI": {
+                "name": "Dow Jones Industrial Average",
+                "correlatory_tickers": [
+                    "^GSPC",
+                    "^TNX"
+                ],
+                "cftc_cot_name": "DOW JONES INDUSTRIAL AVERAGE - CHICAGO BOARD OF TRADE",
+                "asset_group": "Equity Indices",
+                "inverted_cot": false
+            },
+            "^IXIC": {
+                "name": "NASDAQ Composite",
+                "correlatory_tickers": [
+                    "^GSPC",
+                    "QQQ"
+                ],
+                "cftc_cot_name": "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE",
+                "asset_group": "Equity Indices",
+                "inverted_cot": false
+            },
+            "^RUT": {
+                "name": "Russell 2000",
+                "correlatory_tickers": [
+                    "^GSPC",
+                    "IWM"
+                ],
+                "cftc_cot_name": "RUSSELL 2000 STOCK INDEX - ICE FUTURES U.S.",
+                "asset_group": "Equity Indices",
+                "inverted_cot": false
+            },
+            "^FTSE": {
+                "name": "FTSE 100",
+                "correlatory_tickers": [
+                    "^GDAXI",
+                    "^GSPC"
+                ],
+                "cftc_cot_name": "Nan",
+                "asset_group": "Equity Indices",
+                "inverted_cot": false
+            },
+            "^N225": {
+                "name": "Nikkei 225",
+                "correlatory_tickers": [
+                    "JPY=X",
+                    "^GSPC"
+                ],
+                "cftc_cot_name": "NIKKEI STOCK AVERAGE - CHICAGO MERCANTILE EXCHANGE",
+                "asset_group": "Equity Indices",
+                "inverted_cot": false
+            },
+            "^GDAXI": {
+                "name": "DAX Performance Index",
+                "correlatory_tickers": [
+                    "^FTSE",
+                    "^GSPC"
+                ],
+                "cftc_cot_name": "Nan",
+                "asset_group": "Equity Indices",
+                "inverted_cot": false
+            }
+        },
+        "energy": {
+            "CL=F": {
+                "name": "Crude Oil (WTI)",
+                "correlatory_tickers": [
+                    "BZ=F",
+                    "USDCAD=X"
+                ],
+                "cftc_cot_name": "WTI FINANCIAL CRUDE OIL - NEW YORK MERCANTILE EXCHANGE",
+                "asset_group": "Energy",
+                "inverted_cot": false
+            },
+            "BZ=F": {
+                "name": "Brent Last Day Financial",
+                "correlatory_tickers": [
+                    "CL=F",
+                    "RB=F"
+                ],
+                "cftc_cot_name": "BRENT LAST DAY - NEW YORK MERCANTILE EXCHANGE",
+                "asset_group": "Energy",
+                "inverted_cot": false
+            },
+            "NG=F": {
+                "name": "Natural Gas",
+                "correlatory_tickers": [
+                    "CL=F",
+                    "HO=F"
+                ],
+                "cftc_cot_name": "E-MINI NATURAL GAS - NEW YORK MERCANTILE EXCHANGE",
+                "asset_group": "Energy",
+                "inverted_cot": false
+            }
+        },
+        "currencies": {
+            "EURUSD=X": {
+                "name": "EUR/USD",
+                "correlatory_tickers": [
+                    "GBPUSD=X",
+                    "DX=F"
+                ],
+                "cftc_cot_name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+                "asset_group": "Forex",
+                "inverted_cot": false
+            },
+            "JPY=X": {
+                "name": "USD/JPY",
+                "correlatory_tickers": [
+                    "^TNX",
+                    "^N225"
+                ],
+                "cftc_cot_name": "JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE",
+                "asset_group": "Forex",
+                "inverted_cot": true
+            },
+            "GBPUSD=X": {
+                "name": "GBP/USD",
+                "correlatory_tickers": [
+                    "EURUSD=X",
+                    "^FTSE"
+                ],
+                "cftc_cot_name": "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE",
+                "asset_group": "Forex",
+                "inverted_cot": false
+            },
+            "AUDUSD=X": {
+                "name": "AUD/USD",
+                "correlatory_tickers": [
+                    "HG=F",
+                    "GC=F"
+                ],
+                "cftc_cot_name": "AUSTRALIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+                "asset_group": "Forex",
+                "inverted_cot": false
+            },
+            "USDCAD=X": {
+                "name": "USD/CAD",
+                "correlatory_tickers": [
+                    "CL=F",
+                    "^GSPC"
+                ],
+                "cftc_cot_name": "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+                "asset_group": "Forex",
+                "inverted_cot": true
+            },
+            "USDCHF=X": {
+                "name": "USD/CHF",
+                "correlatory_tickers": [
+                    "GC=F",
+                    "EURUSD=X"
+                ],
+                "cftc_cot_name": "SWISS FRANC - CHICAGO MERCANTILE EXCHANGE",
+                "asset_group": "Forex",
+                "inverted_cot": true
+            },
+            "NZDUSD=X": {
+                "name": "NZD/USD",
+                "correlatory_tickers": [
+                    "AUDUSD=X",
+                    "HG=F"
+                ],
+                "cftc_cot_name": "NZ DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+                "asset_group": "Forex",
+                "inverted_cot": false
+            }
+        }
+    }
+}
