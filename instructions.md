@@ -34,7 +34,7 @@
             - Check if dimensions match request dimensions (1month = 20 1d)
             - Check for missing fields 
                 - Clean missing fields
-- CFTC SODAPY for COT data []
+- CFTC SODAPY for COT data [x]
     - Goal: Get the latest COT data of commodity
     - Objective:
         - Store a CFTC asset name map json tree
@@ -43,7 +43,54 @@
             - Yahoo Ticker
             - Asset Group
 
-        - Create a module for dynamically fetching COT data with all date ranges and adheres to CFTC SODAPY API limits (Is it tooearly to get this week's COT data)
+        - Create a module for dynamically fetching COT data with all date ranges and adheres to CFTC SODAPY API limits (Is it too early to get this week's COT data)
+            - Example:
+                '''
+                #!/usr/bin/env python
+
+# make sure to install these packages before running:
+# pip install pandas
+# pip install sodapy
+
+import pandas as pd
+from sodapy import Socrata
+
+# Unauthenticated client only works with public data sets. Note 'None'
+# in place of application token, and no username or password:
+client = Socrata("publicreporting.cftc.gov", None)
+
+# Example authenticated client (needed for non-public datasets):
+# client = Socrata(publicreporting.cftc.gov,
+#                  MyAppToken,
+#                  username="user@example.com",
+#                  password="AFakePassword")
+
+# First 2000 results, returned as JSON from API / converted to Python list of
+# dictionaries by sodapy.
+results = client.get("6dca-aqww", limit=2000)
+
+# Convert to pandas DataFrame
+results_df = pd.DataFrame.from_records(results)
+                '''
+            - CFTC DB URL: 6dca-aqww
+            - Fields to fetch:
+                - market_and_exchange_names
+                - report_date_as_yyyy_mm_dd
+                - yyyy_report_week_ww
+                - contract_market_name
+                - cftc_contract_market_code
+                - cftc_market_code
+                - cftc_region_code
+                - cftc_commodity_code
+                - commodity_name
+                - open_interest_all
+                - noncomm_positions_long_all
+                - noncomm_positions_short_all
+                - noncomm_postions_spread_all
+                - comm_positions_long_all
+                - comm_positions_short_all
+                - nonrept_positions_long_all
+                - nonrept_positions_short_all
         - Add function for fetching the latest COT data of multiple assets that uses previous module
         - Verify full, clean and prepared data for processing (analytics...etc.)
 
@@ -53,6 +100,13 @@
     - Goal: Prepare the ingested data for ML training or/and inference
     - Objective:
         - Create a module for each feature/analytics needed
+            - Features:
+                - raymond_feautres: Features needed to train and/or infer raymond models
+
+            - Analytics:
+                - cot_analytics: Analytics for COT data
+                    - This week's Difference: (OldLong - OldShort) + (NewLong - NewShort)/(New Long + New Short)
+                    - 
         - Add function for choosing features/analytics modules and generating features/analytics 
         - Verify full, clean and processed data for storing, training or inference 
 - ML Inference Preperation []
